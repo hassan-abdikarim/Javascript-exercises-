@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color picker </title>
+
+    <style>
+        #colorPreview{
+            margin: 20px 0;
+            width: 300px;
+            height: 200px;
+            border: 1px solid black ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1>Interactive color picker</h1>
+
+   
+    <label for="color">Choose the color:</label>
+    <input type="color" name="color" id="color">
+
+    <div id="colorPreview">Color preview</div>
+
+    <h2> Color History</h2>
+    <ul id="colorHistory"></ul>
+
+    <button id="clearColorHistory">Clear History</button>
+
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
